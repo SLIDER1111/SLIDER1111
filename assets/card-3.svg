@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="156" viewBox="0 0 820 156" fill="none">
+  <defs>
+    <clipPath id="cardClip3">
+      <rect width="820" height="156" rx="14" />
+    </clipPath>
+    <linearGradient id="bgGrad3" x1="0" y1="0" x2="540" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c4f4d7" />
+      <stop offset="55%" stop-color="#d7e4fb" />
+      <stop offset="100%" stop-color="#d8c1ff" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#cardClip3)">
+    <rect x="0" y="0" width="540" height="156" fill="url(#bgGrad3)" />
+    <text x="24" y="38" fill="#111827" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">GitHub - SLIDER1111/next-project: 🚀 Coming Soon</text>
+    <text x="24" y="68" fill="#374151" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">New open-source project currently in active development.</text>
+    <text x="24" y="88" fill="#374151" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Replace this card link once your next repo goes live!</text>
+    <circle cx="32" cy="128" r="8" fill="#1f2937" />
+    <circle cx="32" cy="128" r="3" fill="#c4f4d7" />
+    <text x="48" y="133" fill="#1f2937" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">SLIDER1111</text>
+
+    <rect x="540" y="0" width="280" height="156" fill="#eceef1" />
+    <rect x="648" y="46" width="64" height="64" rx="16" fill="#0f9d58" />
+    <path d="M680 62 L691 84 L680 79 L669 84 Z" fill="#ffffff" />
+    <circle cx="680" cy="91" r="3.5" fill="#bbf7d0" />
+  </g>
+</svg>
