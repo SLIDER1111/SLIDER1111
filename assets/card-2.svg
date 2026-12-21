@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="156" viewBox="0 0 820 156" fill="none">
+  <defs>
+    <clipPath id="cardClip2">
+      <rect width="820" height="156" rx="14" />
+    </clipPath>
+    <linearGradient id="bgGrad2" x1="0" y1="0" x2="540" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e6b6b" />
+      <stop offset="55%" stop-color="#27477a" />
+      <stop offset="100%" stop-color="#2e3186" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#cardClip2)">
+    <rect x="0" y="0" width="540" height="156" fill="url(#bgGrad2)" />
+    <text x="24" y="38" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">GitHub - SLIDER1111/command-hub: ⌨️ Fast Dev Toolkit</text>
+    <text x="24" y="68" fill="#dbeafe" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">A fast, lightweight command palette and automation toolkit</text>
+    <text x="24" y="88" fill="#dbeafe" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">built for daily developer workflows.</text>
+    <circle cx="32" cy="128" r="8" fill="#e5e7eb" />
+    <circle cx="32" cy="128" r="3" fill="#1e6b6b" />
+    <text x="48" y="133" fill="#f3f4f6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">SLIDER1111</text>
+
+    <rect x="540" y="0" width="140" height="156" fill="#f3f4f6" />
+    <rect x="680" y="0" width="140" height="156" fill="#18181b" />
+    <rect x="562" y="30" width="236" height="96" rx="10" fill="#27272a" stroke="#3f3f46" stroke-width="1.5" />
+    <text x="578" y="54" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">&gt; Type a command...</text>
+    <line x1="562" y1="66" x2="798" y2="66" stroke="#3f3f46" stroke-width="1" />
+    <rect x="572" y="74" width="216" height="20" rx="5" fill="#3f3f46" />
+    <text x="582" y="88" fill="#f4f4f5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">⌘K  Open Command Hub</text>
+    <text x="582" y="112" fill="#9ca3af" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11">⚡  Run Quick Script</text>
+  </g>
+</svg>
